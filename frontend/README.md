@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Getting Started with Create React App
 
 This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
@@ -68,3 +69,38 @@ This section has moved here: [https://facebook.github.io/create-react-app/docs/d
 ### `npm run build` fails to minify
 
 This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+=======
+# 🛍️ CodeAlpha E-Commerce Store
+
+A full-stack e-commerce web application built with React.js, Node.js, and JSON database.
+
+## ✨ Features
+
+- **🔐 User Authentication** - Register, Login, Logout with JWT
+- **👑 Admin Panel** - Complete product management
+- **🛒 Shopping Cart** - Add, view, and manage cart items
+- **📦 Product Catalog** - Browse products with categories
+- **🔒 Forget Password** - Password reset functionality
+- **📱 Responsive Design** - Works on all devices
+
+## 🛠️ Tech Stack
+
+- **Frontend:** React.js, React Router, Axios
+- **Backend:** Node.js, Express.js, JWT, bcrypt
+- **Database:** JSON files (No external database required)
+- **Authentication:** JWT Tokens with secure storage
+- **Styling:** Inline CSS with responsive design
+
+## 🚀 Quick Start
+
+### Prerequisites
+- Node.js (v14 or higher)
+- npm
+
+### Installation & Setup
+
+1. **Clone the repository**
+   ```bash
+   git clone https://github.com/DilaxScript/CodeAlpha_EcommerceStore.git
+   cd CodeAlpha_EcommerceStore
+>>>>>>> a99a686c167806c56c4b238e2c1b85aa4d0fdb18
